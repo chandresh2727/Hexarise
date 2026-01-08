@@ -25,15 +25,15 @@ function Technologies() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center">
           {techs.map((tech, index) => (
             <motion.div
-              key={index}
-              whileHover={{ scale: 1.1 }}
-              className="p-6 border rounded-xl shadow-sm"
-            >
-              <div className="text-blue-600 flex justify-center mb-2">
-                {tech.icon}
-              </div>
-              <p className="font-semibold">{tech.name}</p>
-            </motion.div>
+  whileHover={{ scale: 1.1 }}
+  className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition"
+>
+  <div className="text-indigo-600 flex justify-center mb-2">
+    {tech.icon}
+  </div>
+  <p className="font-medium text-gray-700">{tech.name}</p>
+</motion.div>
+
           ))}
         </div>
       </section>

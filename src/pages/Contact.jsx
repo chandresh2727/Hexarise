@@ -65,9 +65,10 @@ function Contact() {
             rows="4"
           />
 
-          <button className="w-full bg-blue-600 text-white py-3 rounded hover:bg-blue-700">
-            Send Message
-          </button>
+          <button className="w-full bg-indigo-600 text-white py-3 rounded hover:bg-indigo-500 transition">
+  Send Message
+</button>
+
         </form>
       </section>
     </>
